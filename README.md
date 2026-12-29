@@ -18,6 +18,10 @@ An end-to-end data analytics project analyzing **2,000 commercial shipments** (`
    - **Page 2 (`Logistics KPI & SLA Scorecard`):** Latest-month KPI trend cards benchmarked against SLA targets (`90.0%` On-Time, `$0.150/mi` cost, `1.50%` Lost Rate, `3.5` Transit Days), Carrier SLA Matrix with conditional icons, and Top High-Delay Shipping Lanes table.
 
 ---
+<img width="1317" height="806" alt="image" src="https://github.com/user-attachments/assets/8b1ec2ff-a501-4d8e-a74d-a2ac91c1289b" />
+
+<img width="1337" height="807" alt="image" src="https://github.com/user-attachments/assets/6b07a187-7625-4033-abbb-01ff1b129be6" />
+
 
 ## Key Business Insights & Recommendations
 - **Carrier Cost vs. Reliability Trade-Off:** Budget carriers **Amazon Logistics** (`$0.147/mi`) and **USPS** (`$0.146/mi`) offer the lowest rates per mile but suffer the highest lost-package rates (**`4.38%`** and **`4.11%`**). Shifting high-value shipments to **UPS** (**`0.00%` lost rate** at `$0.157/mi`) minimizes inventory loss for a `$0.01/mi` premium.
